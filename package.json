@@ -1,0 +1,17 @@
+{
+  "name": "hoang-anh-lam-website",
+  "version": "1.0.0",
+  "description": "Website công ty TNHH Thương mại và Xây dựng Hoàng Anh Lâm",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "website",
+    "xay-dung"
+  ],
+  "author": "Hoàng Anh Lâm",
+  "license": "MIT"
+}
